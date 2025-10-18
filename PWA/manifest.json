@@ -1,0 +1,16 @@
+{
+  "name": "Mi PWA",
+  "short_name": "PWA App",
+  "description": "Una aplicación web progresiva para practicar el manifiesto JSON.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E6E6FA",
+  "icons": [
+    {
+      "src": "images/pngegg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
